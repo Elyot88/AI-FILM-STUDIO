@@ -1,0 +1,119 @@
+AI FILM STUDIO — Licence d'utilisation gratuite
+Version 1.0 — décembre 2026
+
+Copyright © 2026 Elliot Pezzotti. Tous droits réservés.
+
+AI FILM STUDIO (le « Logiciel »), c'est-à-dire son code source, ses scripts, son
+interface, ses textes, son nom, son icône, son logo et sa documentation, est la
+propriété exclusive de son auteur, Elliot Pezzotti (l'« Auteur »).
+
+Le Logiciel n'est pas un logiciel libre. Son code est consultable, mais aucun
+droit n'est accordé en dehors de ceux listés dans cette licence.
+
+
+1. CE QUE VOUS POUVEZ FAIRE, GRATUITEMENT
+
+L'Auteur vous accorde une licence gratuite, personnelle, non exclusive et non
+transférable pour :
+  a) télécharger le Logiciel depuis sa page officielle (le dépôt GitHub de
+     l'Auteur) ;
+  b) l'installer et l'utiliser sur vos propres ordinateurs, à titre personnel
+     ou professionnel ;
+  c) consulter son code source et le modifier pour votre seul usage, sans
+     diffuser ces modifications ;
+  d) créer des films, images, sons et autres contenus avec le Logiciel.
+
+
+2. VOS CRÉATIONS VOUS APPARTIENNENT
+
+L'Auteur ne revendique aucun droit sur les films et contenus que vous produisez
+avec le Logiciel. Vous pouvez les utiliser, les publier et les vendre
+librement, dans le respect des conditions des services tiers utilisés pour les
+produire (article 5) et des droits des tiers.
+
+
+3. CE QUI EST INTERDIT SANS L'ACCORD ÉCRIT DE L'AUTEUR
+
+  a) redistribuer le Logiciel, en tout ou partie, modifié ou non, notamment le
+     republier, lui ou son paquet d'installation, sur un autre site, dépôt,
+     magasin d'applications ou support ;
+  b) vendre, louer ou sous-licencier le Logiciel, ou le proposer à des tiers
+     sous forme de service en ligne ;
+  c) publier une version modifiée du Logiciel ou un logiciel qui en dérive ;
+  d) réutiliser tout ou partie de son code dans un autre logiciel ;
+  e) retirer ou modifier les mentions de droits d'auteur, ou utiliser le nom
+     « AI FILM STUDIO », son logo ou son icône pour un autre produit.
+
+Pour faire connaître le Logiciel, partagez simplement le lien de sa page
+officielle.
+
+« Forker » le dépôt sur GitHub n'est permis que dans la mesure prévue par les
+conditions d'utilisation de GitHub. Cela ne donne aucun droit supplémentaire,
+notamment pas celui de redistribuer le Logiciel.
+
+
+4. ÉVOLUTION DE LA LICENCE
+
+Le Logiciel est mis à disposition gratuitement pour le moment. L'Auteur peut à
+tout moment modifier ces conditions, proposer des versions payantes ou cesser
+la distribution. Une version déjà téléchargée reste utilisable selon la
+licence qui l'accompagnait.
+
+
+5. LOGICIELS ET SERVICES TIERS
+
+Le Logiciel s'appuie sur des logiciels et des services tiers qui ne sont pas
+couverts par cette licence et restent soumis à leurs propres conditions,
+notamment : Node.js et les bibliothèques installées par pnpm, FFmpeg, Blender,
+Unreal Engine (Epic Games), WanGP (DeepBeepMeep), VoiceStudio, ainsi que les
+API d'Anthropic (Claude), de Higgsfield et de Magnific.
+
+Vous êtes responsable du respect de leurs conditions, de la sécurité de vos
+clés d'API et des coûts facturés par ces services.
+
+
+6. ABSENCE DE GARANTIE
+
+Le Logiciel est fourni « tel quel », sans garantie d'aucune sorte, expresse ou
+implicite, notamment de bon fonctionnement, d'adéquation à un usage
+particulier ou d'absence d'erreurs.
+
+Dans les limites permises par la loi, l'Auteur ne pourra être tenu responsable
+d'aucun dommage direct ou indirect lié à l'utilisation du Logiciel, y compris
+la perte de données, les coûts d'API ou de génération, ou les conséquences de
+l'installation de logiciels tiers.
+
+
+7. FIN DE LA LICENCE
+
+Toute violation de ces conditions met fin automatiquement à votre licence.
+Vous devez alors cesser d'utiliser le Logiciel et en supprimer toutes les
+copies.
+
+
+8. DROIT APPLICABLE
+
+Cette licence est soumise au droit français.
+
+
+9. CONTACT
+
+Pour toute autorisation non prévue ici (redistribution, réutilisation du code,
+partenariat), contactez l'Auteur depuis la page GitHub du projet.
+
+
+--------------------------------------------------------------------------------
+English summary (the French text above prevails)
+
+Copyright © 2026 Elliot Pezzotti. All rights reserved.
+
+AI FILM STUDIO is free to download, install and use, for personal or
+professional purposes, and you own the films you create with it. Without the
+author's written permission, you may not redistribute, sell, rent or
+sublicense the software, offer it as an online service, publish modified
+versions or derivative works, reuse its code in other software, or use its
+name, logo or icon for another product. Third-party software and services keep
+their own terms, and API costs are your responsibility. The software is
+provided "as is", without warranty. The author may change these terms for
+future versions at any time; a version already downloaded remains usable under
+the license that came with it.
