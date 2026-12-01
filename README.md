@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/media/banniere.jpg" alt="AI FILM STUDIO — De l'idée au film. Un seul studio." width="100%">
+  <img src="public/studio-icon.png" alt="Logo AI FILM STUDIO" width="150">
 </p>
 
 <h1 align="center">AI FILM STUDIO</h1>
@@ -10,16 +10,22 @@
 </p>
 
 <p align="center">
+  <b>Windows 10 et 11 uniquement, pour le moment.</b>
+</p>
+
+<p align="center">
   <a href="../../releases/latest"><b>⬇ Télécharger</b></a> &nbsp;·&nbsp;
   <a href="#installation">Installer</a> &nbsp;·&nbsp;
-  <a href="docs/media/guide-installation.mp4">Guide vidéo</a> &nbsp;·&nbsp;
+  <a href="#guide-video">Guide vidéo</a> &nbsp;·&nbsp;
   <a href="LISEZMOI.md">Mode d'emploi</a> &nbsp;·&nbsp;
   <a href="LICENSE">Licence</a>
 </p>
 
 <p align="center">
-  <a href="docs/media/promo.mp4"><img src="docs/media/apercu-promo.jpg" alt="Voir la vidéo de présentation (35 s)" width="720"></a>
+  <img src="docs/media/banniere.jpg" alt="AI FILM STUDIO — De l'idée au film. Un seul studio." width="100%">
 </p>
+
+https://github.com/user-attachments/assets/befc8d63-9fef-488d-8d3d-6c9dbf3aa814
 
 ---
 
@@ -63,15 +69,15 @@ AI FILM STUDIO est une application pour Windows qui produit des courts-métrages
 
 ## Installation
 
-<p align="center">
-  <a href="docs/media/guide-installation.mp4"><img src="docs/media/apercu-guide.jpg" alt="Guide d'installation en vidéo" width="640"></a>
-</p>
+<a id="guide-video"></a>
+
+https://github.com/user-attachments/assets/d826cb59-2f05-4642-925b-91b6535c01da
 
 ### Ce qu'il te faut
 
 | Prérequis | Détail |
 | --- | --- |
-| **Système** | Windows 10 ou 11, avec une connexion internet |
+| **Système** | Windows 10 ou 11, avec une connexion internet (pas encore de version Mac ni Linux) |
 | **Espace disque** | environ 5 Go (studio, Node.js, Blender, FFmpeg) |
 | **Clé Claude** | une clé d'API Anthropic, sur [console.anthropic.com](https://console.anthropic.com) (payée à l'usage) |
 | **Facultatif** | une carte graphique NVIDIA pour générer gratuitement en local avec WanGP |
