@@ -78,9 +78,22 @@ https://github.com/user-attachments/assets/d826cb59-2f05-4642-925b-91b6535c01da
 | Prérequis | Détail |
 | --- | --- |
 | **Système** | Windows 10 ou 11, avec une connexion internet (pas encore de version Mac ni Linux) |
-| **Espace disque** | environ 5 Go (studio, Node.js, Blender, FFmpeg) |
+| **Espace disque** | environ 5 Go pour le studio, plus les outils facultatifs (détail ci-dessous) |
 | **Clé Claude** | une clé d'API Anthropic, sur [console.anthropic.com](https://console.anthropic.com) (payée à l'usage) |
 | **Facultatif** | une carte graphique NVIDIA pour générer gratuitement en local avec WanGP |
+
+#### Espace disque
+
+| Élément | Espace disque |
+| --- | --- |
+| **AI FILM STUDIO** (avec Node.js, Blender et FFmpeg) | environ 5 Go |
+| **WanGP** (facultatif) : programme et environnement Python | environ 10 Go |
+| **+ modèles vidéo WanGP** | environ 22 Go pour Wan 2.1 texte → vidéo 14B, 37 Go pour Wan 2.2 image → vidéo 14B (encodeurs compris) ; chaque modèle de plus ajoute 15 à 30 Go |
+| **VoiceStudio** (facultatif) : application et moteur de voix | environ 9 Go avec une carte NVIDIA, 5 Go sans |
+| **+ modèle de voix OmniVoice** | environ 3,3 Go |
+| **Unreal Engine** (facultatif, à la place de Blender) | 40 à 60 Go |
+
+Avec WanGP et deux modèles vidéo, VoiceStudio et sa voix, compte environ **80 Go**. Les modèles ne se téléchargent que lorsque tu les choisis.
 
 ### En 5 étapes
 
